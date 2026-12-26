@@ -53,7 +53,7 @@ Then open `http://localhost:8000`.
 | `tesseract.min.js`, `worker.min.js`, `core.js`, `eng.txt`, `pdf.min.js`, `pdf.worker.min.js` | Photo and PDF readers, loaded only when needed |
 | `icon-*.png`, `apple-touch-icon.png`, `manifest.webmanifest` | Lets people add it to their home screen |
 | `sw.js` | Lets it open without a connection after the first visit |
-| `THIRD-PARTY-NOTICES.md`, `OUTFIT-FONT-LICENSE.txt` | Licenses for the open-source pieces |
+| `THIRD-PARTY-NOTICES.md` | Licenses for the open-source pieces |
 
 ## Before sharing it widely
 
