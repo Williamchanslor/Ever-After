@@ -1,6 +1,6 @@
 // Lets Ever After open without a connection after the first visit.
 // The page always comes from the network when there is one, so updates show up right away.
-const CACHE = 'ever-after-v28';
+const CACHE = 'ever-after-v33';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png'];
 
 self.addEventListener('install', e => {

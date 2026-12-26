@@ -11,8 +11,14 @@ There's no bank login and no account. Everything you enter stays in your own bro
 - Credit cards and loans with payoff dates, fees and points
 - Investments, dividends and the things you own
 - A financial report with cash flow, net worth, a debt schedule and a statement
+- What matters now: one ranked list of what needs attention
+- Entries marked cleared or not cleared, and what the bank should show until they clear
+- Goals with dates, milestones, when work is optional, and a what-if test for a lost paycheck or a big bill
+- Room rent and home office in the tax estimate
+- A PIN lock, and an export that needs a password
 - Trades with tax lots, a yearly gain and loss report, and a federal tax estimate
 - Previous saves you can look at or go back to
+- Receipt photos that fill in the entry, and pick the account when its last 4 digits are in the name
 - "Ask me anything" for questions like "Can I buy a truck for 1000 a month for 8 years?"
 - Reads bills and receipts from photos and PDFs, on the device
 
