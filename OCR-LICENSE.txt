@@ -1,0 +1,3 @@
+This folder holds Tesseract.js and tesseract.js-core 7.0.0 (https://github.com/naptha/tesseract.js) and English data for the Tesseract OCR engine (https://github.com/tesseract-ocr/tesseract).
+Licensed under the Apache License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0
+Changes: worker.min.js was modified on 2026-12-22 so that initialize() uses a language's code, not its data. Source map references were removed.
