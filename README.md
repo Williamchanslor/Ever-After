@@ -15,7 +15,8 @@ There's no bank login and no account. Everything you enter stays in your own bro
 - Entries marked cleared or not cleared, and what the bank should show until they clear
 - Goals with dates, milestones, when work is optional, and a what-if test for a lost paycheck or a big bill
 - Room rent and home office in the tax estimate
-- A PIN lock, and an export that needs a password
+- A PIN lock
+- Backup files, with an optional password, that restore everything on a new phone
 - Trades with tax lots, a yearly gain and loss report, and a federal tax estimate
 - Previous saves you can look at or go back to
 - Receipt photos that fill in the entry, and pick the account when its last 4 digits are in the name
